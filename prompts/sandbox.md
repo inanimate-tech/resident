@@ -196,8 +196,9 @@ screens.set("main", { brightness = 0.4 })
 ```
 
 - `screens.list()` → each `{ name, w, h, shape, depth, scheme, dpi?, group? }`;
-  `shape` is `"rect"` or `"round"`, `depth` 16 (colour) or 1 (one-bit
-  glass). A board with no screen lists nothing. These are the names
+  `shape` is `"rect"` or `"round"`, `depth` 16 (colour), 8 (greys only:
+  a colour shows as the grey of its lightness) or 1 (one-bit glass). A
+  board with no screen lists nothing. These are the names
   `lvgl.bind(name)` takes.
 - `scheme` is `"dark"` (light marks on a dark ground: glass that emits
   light — TFT, LED, VFD — where blank is unlit) or `"light"` (dark marks on a

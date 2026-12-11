@@ -137,7 +137,7 @@ public:
     // a board registered by hand with addPanel, or a module's bare sprite.
     DisplayDriver* driver = nullptr;
     int8_t screenIndex = -1;      // the screen's index within its driver
-    uint8_t depth = 16;           // 16 colour | 1 one-bit
+    uint8_t depth = 16;           // 16 colour | 8 greys | 1 one-bit
     uint16_t dpi = 0;
     uint16_t bufferRows = 0;
     uint8_t group = 0;            // shared-knob group; 0 = none

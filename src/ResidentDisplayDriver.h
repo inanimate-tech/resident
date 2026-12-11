@@ -20,7 +20,7 @@ struct Screen {
   const char* name = nullptr;     // the name apps use: lvgl.bind("round"), screens.get("p3")
   PanelTarget* target = nullptr;  // geometry + the blit
   const char* shape = "rect";     // "rect" | "round"
-  uint8_t depth = 16;             // 16 = colour, 1 = one-bit glass
+  uint8_t depth = 16;             // 16 = colour, 8 = greys, 1 = one-bit glass
   uint16_t dpi = 0;               // for a drawing library's sizing; 0 = its default
   uint16_t bufferRows = 0;        // lvgl draw-buffer rows; 0 = auto
   uint8_t group = 0;              // screens sharing a knob (one backlight rail) share a nonzero group
