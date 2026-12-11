@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Documentation
+
+- **A screen's `depth` may be 8: greys only.** A board can offer an app a glass on which it shows the app's picture in grey, keeping colour for itself; such a screen reports `depth` 8 in `screens.list()`, and a colour drawn on it appears as the grey of its lightness. Resident reads the value nowhere (the board's `PanelTarget` makes the grey), so this only states 8 beside 16 and 1 in `prompts/sandbox.md`, `docs/api.md` and the field's comments.
+
 ## v0.16.0
 
 ### New features
